@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">CrossShare</string>
+    <string name="pc_to_phone_file_dialog_subtitle"> %1$s want to transfer %2$s &#040;%3$s&#041; to you, do you want to receive？</string>
+    <string name="version_warning">Your CrossShare version (%s) is lower than another connected client.\nPlease update to continue.</string>
+    <string name="privacy_title">Privacy Policy</string>
+    <string name="privacy_decline">diaagree</string>
+    <string name="privacy_agree">back</string>
+    <string name="privacy_notice_title">Notice</string>
+    <string name="privacy_agree_enter">Agree and enter</string>
+    <string name="privacy_exit">exit</string>
+    <string name="privacy_policy_summary">Welcome to CrossShare. We highly value the protection of your personal information and privacy. Before using CrossShare services, please carefully read our 《Privacy Policy》. \n1.We will process your personal information in accordance with the terms you agree to, in order to provide you with our services.\n2.If you agree to this policy, please click "Agree" to start using our products and services. We will make every effort to protect the security of your personal information.\nPlease read the《Privacy Policy》carefully.</string>
+</resources>

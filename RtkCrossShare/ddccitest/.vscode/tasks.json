@@ -1,0 +1,28 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Win32 App",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-o", "ddcci.exe",
+                "main.cpp",
+                "testStringPattern.hpp",
+                "utils/displayUtils.cpp",
+                "utils/strUtils.cpp",
+                "utils/utils.cpp",
+                "utils/crossShareVcpCtrl.cpp",
+                "-Iutils",
+                "-lDxva2",
+                "-static",
+                "-static-libgcc",
+                "-static-libstdc++"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}

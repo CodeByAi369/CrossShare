@@ -1,0 +1,43 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/dialog_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_dialog_corner"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="@android:style/Widget.DeviceDefault.Light.ProgressBar.Large"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        />
+
+    <View
+        android:layout_width="1dp"
+        android:layout_height="10px" />
+
+    <com.realtek.crossshare.ColorBlockView
+        android:id="@+id/color_block_view"
+        android:layout_width="wrap_content"
+        android:layout_height="40px"
+        android:layout_gravity="center"/>
+
+    <View
+        android:layout_width="1px"
+        android:layout_height="30px" />
+
+    <TextView
+        android:id="@+id/verifying_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Verifying..."
+        android:textSize="16sp"
+        android:textColor="#999999"
+        />
+
+
+</LinearLayout>

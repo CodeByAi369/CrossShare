@@ -1,0 +1,16 @@
+# Uncomment the next line to define a global platform for your project
+source 'https://mirrors.tuna.tsinghua.edu.cn/git/CocoaPods/Specs.git'
+source 'https://cdn.cocoapods.org/'
+platform :osx, '12.4'
+
+target 'CrossShare' do
+  # Comment the next line if you don't want to use dynamic frameworks
+  use_frameworks!
+
+  # Pods for CrossShare
+
+  pod 'SwiftyJSON'
+  pod 'SnapKit'
+  pod 'Alamofire'
+  pod 'RealmSwift'
+end

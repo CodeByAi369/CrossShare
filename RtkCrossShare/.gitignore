@@ -1,0 +1,9 @@
+.idea/
+clipboard/libs/*
+client/*.exe
+ddccitest/*.exe
+client/platform/iOS/CrossShare_iOS/**/._*
+client/platform/iOS/CrossShare_iOS/**/xcuserdata/
+**/.DS_Store
+**/._.DS_Store
+xcuserdata/
