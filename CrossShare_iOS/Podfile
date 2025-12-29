@@ -1,0 +1,43 @@
+# 使用 CocoaPods CDN 源，加快 pod install 速度
+source 'https://cdn.cocoapods.org/'
+
+platform :ios, '17.0'
+
+target 'CrossShare_iOS' do
+  # Comment the next line if you don't want to use dynamic frameworks
+  use_frameworks!
+
+  # Pods for CrossShare_iOS
+
+  pod 'SwiftyJSON'
+  pod 'SnapKit'
+  pod 'Alamofire'
+  pod 'MBProgressHUD'
+  pod 'SWCompression', '~> 4.8'
+  pod 'MMWormhole', '~> 2.0.0'
+  pod 'RealmSwift', '~> 10.49.0'
+
+  target 'CrossShare_iOSTests' do
+    inherit! :search_paths
+    # Pods for testing
+  end
+
+  target 'CrossShare_iOSUITests' do
+    # Pods for testing
+  end
+  target 'share' do
+    use_frameworks!
+    pod 'SwiftyJSON'
+    pod 'SnapKit'
+    pod 'MBProgressHUD'
+  end
+
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings["IPHONEOS_DEPLOYMENT_TARGET"] = "17.0"
+    end
+  end
+end
